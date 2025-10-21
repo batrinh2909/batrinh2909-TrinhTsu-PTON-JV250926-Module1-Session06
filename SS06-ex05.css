@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar {
+    background-color: green; 
+    color: white;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 2em;
+    font-weight: bold;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 0.9em;
+}
+
+.content {
+    text-align: center;
+    padding: 150px 20px; 
+    background-color: whitesmoke; 
+}
+
+.content h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    color: black;
+}
+
+.content p {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+    color: black;
+}
+
+.getstarted {
+    background-color: green; 
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.features-container {
+    display: flex;
+    justify-content: center; 
+    gap: 20px;
+    padding: 20px 50px;
+    background-color: white; 
+}
+
+.feature-box {
+    flex: 1; 
+    max-width: 300px;
+    background-color: grey; 
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.footer {
+    background-color: rgb(28, 27, 27); 
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.9em;
+    color: white;
+}
+.footer a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}

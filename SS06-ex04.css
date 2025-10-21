@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header {
+    background-color: rgb(49, 142, 49); 
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+    font-size: 2em;
+}
+
+header nav a {
+    color: white;
+    margin: 0 10px;
+}
+
+.container {
+    display: flex; 
+    width: 80%;
+    margin: 20px auto;
+    border: 1px solid #000000; 
+}
+
+.sidebar {
+    width: 25%; 
+    padding: 20px;
+    background-color: #e6e6e6; 
+    border-right: 1px solid #ddd;
+}
+
+.sidebar h2 {
+    margin-top: 0;
+    font-size: 1.5em;
+    color: #333;
+    padding-bottom: 10px;
+}
+
+.sidebar ul {
+    list-style: none; 
+    padding: 0;
+}
+
+.sidebar li a {
+    color: #007bff; 
+    padding: 5px 0;
+    display: block;
+}
+
+.content {
+    width: 75%; /* Chiếm 75% còn lại */
+    padding: 30px;
+}
+
+.post {
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #aeaeae; 
+    align-items: flex-start; 
+}
+
+.post:last-child {
+    border-bottom: none; 
+}
+.post h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.3em;
+    width: 100%; 
+}
+
+.post img {
+    width: 100px; 
+    height: auto;
+    margin-right: 15px;
+    border-radius: 50%;
+}
+
+.post p {
+    margin: 0;
+    font-size: 0.9em;
+    color: #555;
+}
+
+footer {
+    background-color: #222; 
+    color: white;
+    text-align: center; 
+    padding: 10px 10%; 
+    font-size: 0.85em;
+    box-sizing: border-box; 
+    margin:0 auto;
+}
+
+
+footer a {
+    color: white;
+    text-decoration: underline;
+}
+
