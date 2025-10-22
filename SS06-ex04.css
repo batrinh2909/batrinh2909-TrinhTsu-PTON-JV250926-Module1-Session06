@@ -53,7 +53,7 @@ header nav a {
 }
 
 .content {
-    width: 75%; /* Chiếm 75% còn lại */
+    width: 75%;
     padding: 30px;
 }
 
@@ -102,4 +102,5 @@ footer a {
     color: white;
     text-decoration: underline;
 }
+
 
